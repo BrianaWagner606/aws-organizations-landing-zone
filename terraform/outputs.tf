@@ -1,0 +1,9 @@
+output "organization_id"     { value = aws_organizations_organization.org.id }
+output "root_id"             { value = aws_organizations_organization.org.roots[0].id }
+output "security_ou_id"      { value = aws_organizations_organizational_unit.security.id }
+output "workloads_ou_id"     { value = aws_organizations_organizational_unit.workloads.id }
+output "dev_ou_id"           { value = aws_organizations_organizational_unit.development.id }
+output "prod_ou_id"          { value = aws_organizations_organizational_unit.production.id }
+output "dev_account_id"      { value = aws_organizations_account.dev.id }
+output "prod_account_id"     { value = aws_organizations_account.prod.id }
+output "security_account_id" { value = aws_organizations_account.security.id }
